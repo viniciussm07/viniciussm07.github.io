@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://viniciussm07.github.io/sitemap.xml
