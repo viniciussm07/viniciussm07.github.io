@@ -17,8 +17,13 @@ index.html              página única
 404.html                página de erro, mesmo estilo
 assets/css/site.css     tokens + layout + movimento
 assets/js/site.js       reveal, hora local, ano, menu mobile
-assets/img/favicon.png
+assets/img/favicon.svg              mark: V laranja sobre tile preto
+assets/img/favicon-16.png
+assets/img/favicon-32.png
+assets/img/favicon-48.png
+assets/img/apple-touch-icon.svg
 assets/img/apple-touch-icon.png
+favicon.ico             raiz, 16/32/48 para requests a /favicon.ico
 robots.txt
 sitemap.xml
 ```
